@@ -28,7 +28,7 @@ After completing the lab, we were able to see that the measured capacitors were 
 * Computer
 * D.C. Power Supply
 ## Test Procedures
-
+* 
 # Results
 
 * Tables / Drawings / Pictures
