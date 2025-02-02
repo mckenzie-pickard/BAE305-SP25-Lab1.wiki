@@ -1,0 +1,38 @@
+Welcome to the BAE305-SP25-Lab1 wiki!
+# Laboratory Report for Lab 1 of BAE305 Spring 2025
+# Lab 1: Knowing your Instruments
+* By: McKenzie Pickard and Philip Caldbeck
+* 2 February 2025
+# Summary
+In this lab, we were able to learn about how to use different types of electronic test equipment's that we will be using throughout the semester. This lab was also used to help introduce us to GitHub and how to use it for future collaborations and reports. We were able to use these equipment to measure the resistance in various resistors, capacitance in different capacitors, and the voltage output of the DCPS. We were able to measure the resistor values through color matching it using the resistor charts and by the Fluke DMM. The capacitance was measured through the Fluke DMM as well. By using the DC Power Supply, the voltage values were recorded and compared depending on the different outputs: 1.5V, 7V, 12V. The oscilloscope was used to measure the amplitude and frequency of the waves. 
+
+After completing the lab, we were able to see that the measured capacitors were within range of the stated value. Looking at the different outputs using the D.C. Power Supply, we saw that the values remained close to its intended values. For example, the 7V, by using the 1-20V output remained within a thousandth of 7V, sitting at 6.98V. The 12V output for 7V stayed at around 12.01V while the 3.3/5V output was 5.178V. While we were using the Function Generator to compare different methods of gathering data for the amplitude and frequency, we gathered that the Fluke DMM was the least reliable compared to the moveable cursors, measurement button, and counting squares method. 
+## Materials
+* 4 different resistors
+* 4 different capacitors
+* 10kΩ Resistor
+# Assembly Procedure
+1. Make a table for the 4 resistors that include columns labelled, Color Code, Expected Resistance, Maximum Value, Minimum Value, and Measured Resistance. 
+2. Fill out the table using the Fluke DMM and then make separate calculations to find the maximum and minimum values based off of the tolerances. 
+3. If the measured values aren't within the maximum and minimum values, then it isn't within tolerance for the resistor.
+4. Using a similar method to step 2, using the Fluke DMM to measure the capacitance for the 4 capacitors and decide if it aligns with the expected value.
+5. Turn on the D.C. Power Supply and set the main output current to the minimum value (this goes for all the other knobs as well). Then set the voltage to one of the three voltage values: +1.5V, +7.0V, +12.0V. Make sure to change the leads to the DMM to see if they are set to measure voltage and then set the front dial to read D.C. voltage. 
+6. Make a 4x4 table and label them based off of the voltages (1.5, 7, 12 V) and the other for the leads (1-20V, 12V, 3.3/5V). By changing the lead outputs for each of the different voltages, measure the voltage values using the DMM. 
+7. Grab the 10kΩ resistor and connect it to the output of the Function Generator and set it to produce a 2kHz sine wave of maximum amplitude.
+8. Use the oscilloscope to observe the signal to measure for amplitude and frequency. Measure them by using 4 methods: counting the squares, moving the cursors, measurement button, and using the Fluke DMM.
+9. Mess around with the frequency and amplitude features of the generated sinusoidal and record what happens in the oscilloscope and the DMM.
+## Test Equipment
+* Digital Multimeter
+* Function Generator
+* Oscilloscope
+* Computer
+* D.C. Power Supply
+## Test Procedures
+
+# Results
+
+* Tables / Drawings / Pictures
+# Discussion
+* Answers to proposed questions
+# Conclusion
+* 1-2 paragraphs
