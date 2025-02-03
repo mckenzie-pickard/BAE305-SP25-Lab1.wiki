@@ -12,6 +12,7 @@ After completing the lab, we were able to see that the measured capacitors were 
 * 4 different capacitors
 * 10kΩ Resistor
 # Assembly Procedure
+
 1. Make a table for the 4 resistors that include columns labelled, Color Code, Expected Resistance, Maximum Value, Minimum Value, and Measured Resistance. 
 2. Fill out the table using the Fluke DMM and then make separate calculations to find the maximum and minimum values based off of the tolerances. 
 3. If the measured values aren't within the maximum and minimum values, then it isn't within tolerance for the resistor.
