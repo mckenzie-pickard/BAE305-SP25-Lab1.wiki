@@ -67,7 +67,9 @@ The 1.5, 7 and 12 V are the voltage inputs into the D.C Power Supply.
 | Measurement Button | 10.6 | 2.015 | 
 | Fluke DMM | 7.10 | 2.013 | 
 
+The Different methods are for the Function Generator and the sine waves produced. 
 # Discussion
+ 
 * Answers to proposed questions
 # Conclusion
 * 1-2 paragraphs
