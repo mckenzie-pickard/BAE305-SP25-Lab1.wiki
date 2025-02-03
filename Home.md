@@ -21,6 +21,7 @@ After completing the lab, we were able to see that the measured capacitors were 
 6. Make a 4x4 table and label them based off of the voltages (1.5, 7, 12 V) and the other for the leads (1-20V, 12V, 3.3/5V). By changing the lead outputs for each of the different voltages, measure the voltage values using the DMM. 
 7. Grab the 10kΩ resistor and connect it to the output of the Function Generator and set it to produce a 2kHz sine wave of maximum amplitude.
 8. Use the oscilloscope to observe the signal to measure for amplitude and frequency. Measure them by using 4 methods: counting the squares, moving the cursors, measurement button, and using the Fluke DMM.
+[Oscilloscope sine wave ](https://github.com/mckenzie-pickard/BAE305-SP25-Lab1/blob/main/processed-CD8F19FB-4DDA-4C3A-ABDA-7BE89D35EBAA.jpeg)
 9. Mess around with the frequency and amplitude features of the generated sinusoidal and record what happens in the oscilloscope and the DMM.
 ## Test Equipment
 * Digital Multimeter
