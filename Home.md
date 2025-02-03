@@ -37,20 +37,36 @@ After completing the lab, we were able to see that the measured capacitors were 
 * When measuring for the different voltages and outputs, you need to change the bottom lead for the D.C. Power Supply to the correct output (3.3/5V, 12VDC, 1-20V). Make sure to move the other lead, so it's directly above it
 # Results
 | Color for Resistors | Expected Resistance Value (Ω) | Measured Resistance Value (Ω) | Max.(Ω) | Min.(Ω) |
-| ------ | ----------------------------- | --------------------------- | ---- | ---- |
+| ------ | :-----------------------------: | :---------------------------: | :----: | :----: |
 | Brown, Green, Black, Gold | 15 (+-) 5% | 15 | 18 | 12 |
 | Brown Black Brown Gold | 100 (+-) 5% | 99 | 120 | 80 |
 | Green Blue Red Gold | 5.6k (+-) 5% | 5.61k | 6.72k | 4.48k |
 | Brown Black Blue Gold | 10M (+-) 5% | 10.16M | 12M | 8M |
 
 | Capacitors | Expected Value (F) | Measured Value (F) |
-| ---------- | ------------------ | ------------------ |
+| ---------- | :------------------: | :------------------: |
 | 1 | 100 uF (+-) 20% | 104.1 uF |
 | 2: 105Z | 1 uF +80% -20% | 1.17 uF |
 | 3: 22J | 22 pF | 0.3 nF |
 | 4: 102K | 1 nF +-10% | 1.3 nF |
 
 Our multimeter cannot measure below 300nF, so we would need to use an RCL circuit to measure this capacitor (4).
+
+| Lead Outputs | 1.5V | 7V | 12V | 
+| ------------ | :----: | :--: | :---: |
+| 1-20 V | 1.495 V | 6.98 V | 12.01 V |
+| 12 V | 12.01 V | 12.01 V | 12.01 V |
+| 3.3/5 V | 5.176 V | 5.177 V | 5.178 V |
+
+The 1.5, 7 and 12 V are the voltage inputs into the D.C Power Supply. 
+
+| Methods for FG | Amplitude (V) | Frequency (kHz) | 
+| -------------- | :-------------: | :---------------: | 
+| Counting Squares | 10 | 2 | 
+| Moveable Cursors | 10.4 | 2.016 | 
+| Measurement Button | 10.6 | 2.015 | 
+| Fluke DMM | 7.10 | 2.013 | 
+
 # Discussion
 * Answers to proposed questions
 # Conclusion
