@@ -18,6 +18,7 @@ After completing the lab, we were able to see that the measured capacitors were 
 3. If the measured values aren't within the maximum and minimum values, then it isn't within tolerance for the resistor.
 4. Using a similar method to step 2, using the Fluke DMM to measure the capacitance for the 4 capacitors and decide if it aligns with the expected value.
 5. Turn on the D.C. Power Supply and set the main output current to the minimum value (this goes for all the other knobs as well). Then set the voltage to one of the three voltage values: +1.5V, +7.0V, +12.0V. Make sure to change the leads to the DMM to see if they are set to measure voltage and then set the front dial to read D.C. voltage. 
+[Example of +7.0V on D.C. Power Supply with Fluke DMM](https://github.com/mckenzie-pickard/BAE305-SP25-Lab1/blob/main/processed-677FD8E2-3E43-4906-A9B6-B7FB1DBC2488.jpeg)
 6. Make a 4x4 table and label them based off of the voltages (1.5, 7, 12 V) and the other for the leads (1-20V, 12V, 3.3/5V). By changing the lead outputs for each of the different voltages, measure the voltage values using the DMM. 
 7. Grab the 10kΩ resistor and connect it to the output of the Function Generator and set it to produce a 2kHz sine wave of maximum amplitude.
 8. Use the oscilloscope to observe the signal to measure for amplitude and frequency. Measure them by using 4 methods: counting the squares, moving the cursors, measurement button, and using the Fluke DMM.
