@@ -31,10 +31,10 @@ After completing the lab, we were able to see that the measured capacitors were 
 * Computer
 * D.C. Power Supply
 ## Test Procedures
-* To measure the resistance for each resistor, attach each lead from the Fluke DMM, which is set to the Ω settings, to each end of the resistor
+* To measure the resistance for each resistor, attach each lead from the Fluke DMM, which is set to the Ω settings, to each end of the resistor.
 * To calculate for the maximum and minimum value, use the expected resistance value (from the colors on the resistor) and either add it or minus it from the expected resistance value multiplied by the tolerance value (example: 20% would be 0.2). Add it for maximum and minus for minimum.
-* To measure the capacitance, set the Fluke DMM to measure for farad (it looks like a pair of parallel lines) and then attach the leads to each end of the capacitance
-* When measuring for the different voltages and outputs, you need to change the bottom lead for the D.C. Power Supply to the correct output (3.3/5V, 12VDC, 1-20V). Make sure to move the other lead, so it's directly above it
+* To measure the capacitance, set the Fluke DMM to measure for farad (it looks like a pair of parallel lines) and then attach the leads to each end of the capacitance.
+* When measuring for the different voltages and outputs, you need to change the bottom lead for the D.C. Power Supply to the correct output (3.3/5V, 12VDC, 1-20V). Make sure to move the other lead, so it's directly above it.
 # Results
 | Color for Resistors | Expected Resistance Value (Ω) | Measured Resistance Value (Ω) | Max.(Ω) | Min.(Ω) |
 | ------ | :-----------------------------: | :---------------------------: | :----: | :----: |
