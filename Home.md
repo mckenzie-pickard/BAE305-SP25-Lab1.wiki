@@ -2,7 +2,7 @@ Welcome to the BAE305-SP25-Lab1 wiki!
 # Laboratory Report for Lab 1 of BAE305 Spring 2025
 # Lab 1: Knowing your Instruments
 * By: McKenzie Pickard and Philip Caldbeck
-* 2 February 2025
+* 3 February 2025
 # Summary
 In this lab, we were able to learn about how to use different types of electronic test equipment's that we will be using throughout the semester. This lab was also used to help introduce us to GitHub and how to use it for future collaborations and reports. We were able to use these equipment to measure the resistance in various resistors, capacitance in different capacitors, and the voltage output of the DCPS. We were able to measure the resistor values through color matching it using the resistor charts and by the Fluke DMM. The capacitance was measured through the Fluke DMM as well. By using the DC Power Supply, the voltage values were recorded and compared depending on the different outputs: 1.5V, 7V, 12V. The oscilloscope was used to measure the amplitude and frequency of the waves. 
 
@@ -69,7 +69,12 @@ The 1.5, 7 and 12 V are the voltage inputs into the D.C Power Supply.
 
 The Different methods are for the Function Generator and the sine waves produced. 
 # Discussion
- 
-* Answers to proposed questions
+## Objective 1: Use the above-listed lab equipment to measure and verify equipment, component, and circuit values.
+### Discussion Question 1
+When looking at the  D.C. voltage and DMM, the instruments do agree with each other as the values remained within a few thousandths of a volt. This shows that out Fluke DMM is accurate and that the D.C. Power Supply can supply the prescribed voltage to within a few thousandths of a volt of accuracy.
+### Discussion Question 2
+After using the 4 methods on the Function Generator, the instruments do not agree with each other. The Fluke DMM multimeter differs. The amplitude of the voltage as measured by the multimeter of sine wave functions uses the Root Mean Square approach. Essentially, it divides the amplitude by the square root of 2. This yields approximately 10V/1.414, or about 7.1V. This is why the Fluke DMM is displaying a different value for the amplitude (7.1V) when compared to the values we estimated using the three other methods (counting squares, moveable cursors, measurement button), which yielded an amplitude in the 10.4-10.6V range as shown in the table above. 
 # Conclusion
-* 1-2 paragraphs
+After completion of this lab, we were able to gain crucial skills that will be used constantly throughout the remainder of the semester. On the practical side, we were able to practice using the Fluke DMM as a quick way to measure resistance, voltage, and capacitance in a variety of circuit configuration. Additionally, we used the oscilloscope, which is another great tool in analyzing circuits, especially when it comes to troubleshooting issues within complex circuits. We also spent some time identifying and measuring the expected and true values of both resistors and capacitors. This brought to light the importance of verifying the accuracy of our electrical components and knowing that we cannot always take the printed resistance / capacitance at face-value. All these tools will be very useful as we begin the process of designing, building, and optimizing our project over the semester. 
+
+Additionally, this lab provided important insight into the uses and limitations of the equipment available for us to use. We learned about the differences in measurement accuracy and procedure between the Fluke DMM and the oscilloscope. We also gain valuable knowledge on how changing the frequency and amplitude affects the generated signal, and why recognizing these patterns could help us in diagnosing issues within circuits. 
